@@ -87,5 +87,5 @@ typings/
 out/
 .gitignore
 
+.env*
 !.env.example
-config.bat
